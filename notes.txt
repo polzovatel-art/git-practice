@@ -1,1 +1,2 @@
 Мои заметки по Git
+Изучаю add и git commit
